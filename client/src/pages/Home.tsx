@@ -18,7 +18,7 @@ export default function Home() {
             <h1 className="text-5xl md:text-6xl font-bold leading-tight">
               <span className="text-4xl">🐻</span>
               <br />
-              XCC - Bear market?
+              Bear market.
               <br />
               <span className="text-accent">Get a bear.</span>
             </h1>
