@@ -1,28 +1,6 @@
 import { Button } from "@/components/ui/button";
-import { ExternalLink, Download } from "lucide-react";
 
 export default function Home() {
-  const bearImages = [
-    {
-      src: "https://d2xsxph8kpxj0f.cloudfront.net/310519663308301979/erxFEdwsr7TB4KaQapbYzU/xcc_bear_success_final-aMFqv5H5DCJnYqXUnYHf3i.webp",
-      alt: "Bear Success",
-      title: "Success Bear",
-      description: "When the gains come through"
-    },
-    {
-      src: "https://d2xsxph8kpxj0f.cloudfront.net/310519663308301979/erxFEdwsr7TB4KaQapbYzU/xcc_bear_breakdown_final-Yyyv5EGbPkryfp9WabAu6E.webp",
-      alt: "Bear Breakdown",
-      title: "Breakdown Bear",
-      description: "When the losses hit hard"
-    },
-    {
-      src: "https://d2xsxph8kpxj0f.cloudfront.net/310519663308301979/erxFEdwsr7TB4KaQapbYzU/xcc_bear_sleepless_final-2xCEMVQKTARfaxAM7WmXcp.webp",
-      alt: "Bear Sleepless",
-      title: "Sleepless Bear",
-      description: "When the grind never stops"
-    }
-  ];
-
   return (
     <div className="min-h-screen bg-background text-foreground flex flex-col">
       {/* Main Content */}
@@ -31,7 +9,7 @@ export default function Home() {
           {/* Top Tag */}
           <div className="text-center">
             <div className="inline-block border border-accent/50 rounded-full px-4 py-2 text-sm text-accent mb-8">
-              XCC • Meme project for the bear market
+              XCC - Bear Market Survivor Club
             </div>
           </div>
 
@@ -40,7 +18,7 @@ export default function Home() {
             <h1 className="text-5xl md:text-6xl font-bold leading-tight">
               <span className="text-4xl">🐻</span>
               <br />
-              Bear market.
+              XCC - Bear market?
               <br />
               <span className="text-accent">Get a bear.</span>
             </h1>
@@ -136,43 +114,18 @@ export default function Home() {
         <p>© XCC • Built for the bear market</p>
       </footer>
 
-      {/* Bear Gallery Section */}
-      <section className="min-h-screen bg-card/30 py-20 px-4">
-        <div className="max-w-4xl mx-auto space-y-12">
-          <h2 className="text-4xl font-bold text-center text-accent mb-12">Meet the Bear</h2>
-          
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {bearImages.map((bear, idx) => (
-              <div key={idx} className="flex flex-col items-center space-y-4">
-                <div className="w-full aspect-square rounded-lg overflow-hidden border border-border bg-background/50">
-                  <img 
-                    src={bear.src} 
-                    alt={bear.alt}
-                    className="w-full h-full object-cover"
-                  />
-                </div>
-                <div className="text-center space-y-2">
-                  <h3 className="text-lg font-bold text-foreground">{bear.title}</h3>
-                  <p className="text-sm text-muted-foreground">{bear.description}</p>
-                </div>
-              </div>
-            ))}
-          </div>
 
-          <div className="text-center pt-8">
-            <p className="text-muted-foreground mb-4">
-              One bear, many moods. All holding on to the money.
-            </p>
-            <p className="text-sm text-accent font-semibold">
-              More expressions coming soon...
-            </p>
-          </div>
-        </div>
-      </section>
 
       {/* Whitepaper Section */}
       <section id="whitepaper" className="min-h-screen bg-background py-20 px-4">
         <div className="max-w-2xl mx-auto space-y-12">
+          {/* Subtitle Tag */}
+          <div className="text-center mb-8">
+            <div className="inline-block border border-accent/50 rounded-full px-4 py-2 text-sm text-accent">
+              XCC - Bear Market Survivor Club
+            </div>
+          </div>
+          
           <h2 className="text-4xl font-bold text-center text-accent mb-12">Whitepaper</h2>
           
           <div className="space-y-12 text-muted-foreground">
