@@ -88,13 +88,6 @@ export default function Home() {
       {/* Whitepaper Section */}
       <section id="whitepaper" className="min-h-screen bg-background py-20 px-4">
         <div className="max-w-2xl mx-auto space-y-12">
-          {/* Subtitle Tag */}
-          <div className="text-center mb-8">
-            <div className="inline-block border border-accent/50 rounded-full px-4 py-2 text-sm text-accent">
-              XCC - Bear Market Survivor Club
-            </div>
-          </div>
-          
           <h2 className="text-4xl font-bold text-center text-accent mb-12">Whitepaper</h2>
           
           <div className="space-y-12 text-muted-foreground">
