@@ -65,38 +65,7 @@ export default function Home() {
             </Button>
           </div>
 
-          {/* Info Cards */}
-          <div className="space-y-4 pt-8">
-            {/* What is XCC */}
-            <div className="border border-border rounded-lg p-6 space-y-3 bg-card/50">
-              <h2 className="text-xl font-bold text-accent text-center">What is XCC?</h2>
-              <p className="text-center text-muted-foreground leading-relaxed">
-                XCC is a meme project born from the bear market.
-              </p>
-              <p className="text-center text-muted-foreground leading-relaxed">
-                It is built around one simple idea:
-                <br />
-                when the market gets cold, people <span className="font-bold text-foreground">still need something clear, memorable, and easy to rally around.</span>
-              </p>
-            </div>
 
-            {/* Why XCC */}
-            <div className="border border-border rounded-lg p-6 space-y-3 bg-card/50">
-              <h2 className="text-xl font-bold text-accent text-center">Why XCC?</h2>
-              <p className="text-center text-muted-foreground leading-relaxed">
-                Because not every project needs complicated words.
-              </p>
-              <p className="text-center text-muted-foreground leading-relaxed">
-                XCC is simple:
-                <br />
-                <span className="font-bold text-foreground">a strong meme,</span>
-                <br />
-                <span className="font-bold text-foreground">a clear symbol,</span>
-                <br />
-                and a <span className="font-bold text-foreground">community that understands this market.</span>
-              </p>
-            </div>
-          </div>
 
           {/* Footer CTA */}
           <div className="text-center text-sm text-muted-foreground pt-4">
