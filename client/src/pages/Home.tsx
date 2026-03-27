@@ -11,7 +11,7 @@ export default function Home() {
           <div className="text-lg md:text-xl font-bold text-foreground">XCC</div>
           <div className="flex gap-2 md:gap-6 text-sm md:text-base">
             <Link href="/" className="text-muted-foreground hover:text-foreground transition">Home</Link>
-            <Link href="/about-bero" className="text-muted-foreground hover:text-foreground transition">About Bero</Link>
+            <Link href="/about-bero" className="text-muted-foreground hover:text-foreground transition">Story</Link>
             <a href="#whitepaper" className="text-muted-foreground hover:text-foreground transition">Whitepaper</a>
           </div>
         </div>
@@ -35,6 +35,9 @@ export default function Home() {
             <br />
             <span className="text-accent">Get a bear.</span>
           </h1>
+          <p className="text-sm md:text-lg text-muted-foreground mt-4 md:mt-6 font-semibold">
+            Got liquidated? <span className="text-accent">Get a bear.</span>
+          </p>
         </div>
 
         {/* Bero Introduction Section */}
