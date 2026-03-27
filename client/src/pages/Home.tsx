@@ -78,13 +78,9 @@ export default function Home() {
 
         {/* Description */}
         <div className="space-y-3 md:space-y-4 text-muted-foreground mb-8 md:mb-12">
-          <p className="text-sm md:text-base">A meme project built for this cycle.</p>
-          <p className="text-sm md:text-base leading-relaxed">
-            No fake roadmap. No forced narrative.
-            <br />
-            Just a simple meme, a clear identity, and a
-            <br />
-            community built for the bear market.
+          <p className="text-sm md:text-base">Still here?</p>
+          <p className="text-sm md:text-base leading-relaxed font-semibold text-foreground">
+            You're one of us.
           </p>
         </div>
 
