@@ -72,33 +72,39 @@ export default function AboutBero() {
           <div className="bg-card border border-border rounded-lg p-6 md:p-8 my-12 md:my-20">
             <h2 className="text-2xl md:text-3xl font-bold text-foreground mb-6 md:mb-8">What Does This Mean?</h2>
             
-            <div className="space-y-6 md:space-y-8">
-              <div>
-                <h3 className="text-base md:text-lg font-semibold text-accent mb-2 md:mb-3">Loss is Real</h3>
-                <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
-                  In crypto, losses hurt. They're not theoretical. The missing tooth is a permanent reminder that failure leaves marks. But marks don't define you.
-                </p>
+            <div className="space-y-8 md:space-y-12">
+              <div className="space-y-3">
+                <h3 className="text-lg md:text-xl font-bold text-accent">Loss is real.</h3>
+                <div className="text-sm md:text-base text-muted-foreground leading-relaxed space-y-2">
+                  <p>It hurts.</p>
+                  <p>It stays.</p>
+                  <p className="text-foreground font-semibold">But it doesn't end you.</p>
+                </div>
               </div>
 
-              <div>
-                <h3 className="text-base md:text-lg font-semibold text-accent mb-2 md:mb-3">Recovery is a Choice</h3>
-                <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
-                  Bero didn't disappear after the liquidation. Bero didn't quit. Bero picked up what was left and smiled again. That's the choice every survivor makes.
-                </p>
+              <div className="space-y-3">
+                <h3 className="text-lg md:text-xl font-bold text-accent">You don't quit.</h3>
+                <div className="text-sm md:text-base text-muted-foreground leading-relaxed space-y-2">
+                  <p>You pick up what's left.</p>
+                  <p className="text-foreground font-semibold">And you keep going.</p>
+                </div>
               </div>
 
-              <div>
-                <h3 className="text-base md:text-lg font-semibold text-accent mb-2 md:mb-3">Hold Tighter</h3>
-                <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
-                  After the pain, Bero holds tighter than ever. Not out of desperation, but out of understanding. You learn to hold only after you've lost everything.
-                </p>
+              <div className="space-y-3">
+                <h3 className="text-lg md:text-xl font-bold text-accent">After that…</h3>
+                <div className="text-sm md:text-base text-muted-foreground leading-relaxed space-y-2">
+                  <p>You hold tighter.</p>
+                  <p>Not out of fear—</p>
+                  <p className="text-foreground font-semibold">but because you understand.</p>
+                </div>
               </div>
 
-              <div>
-                <h3 className="text-base md:text-lg font-semibold text-accent mb-2 md:mb-3">The Smile</h3>
-                <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
-                  The smile is not about forgetting. It's about acceptance. It's about knowing that you survived, and that survival is enough.
-                </p>
+              <div className="space-y-3">
+                <h3 className="text-lg md:text-xl font-bold text-accent">And you smile.</h3>
+                <div className="text-sm md:text-base text-muted-foreground leading-relaxed space-y-2">
+                  <p>Not because it didn't hurt.</p>
+                  <p className="text-foreground font-semibold">But because you survived.</p>
+                </div>
               </div>
             </div>
           </div>
