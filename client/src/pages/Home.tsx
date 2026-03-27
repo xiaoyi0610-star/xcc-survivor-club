@@ -43,7 +43,7 @@ export default function Home() {
             {/* Bero Image */}
             <div className="flex justify-center order-2 md:order-1">
               <img 
-                src="https://d2xsxph8kpxj0f.cloudfront.net/310519663308301979/erxFEdwsr7TB4KaQapbYzU/bero_happy_with_bg_d469a4b1.png"
+                src="https://d2xsxph8kpxj0f.cloudfront.net/310519663308301979/erxFEdwsr7TB4KaQapbYzU/bero_happy_transparent_v2_b4a18292.png"
                 alt="Bero - The Bear"
                 className="w-full max-w-xs h-auto"
               />
