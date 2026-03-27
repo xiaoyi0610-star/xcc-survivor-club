@@ -30,47 +30,41 @@ export default function AboutBero() {
             {/* Image */}
             <div className="flex justify-center order-2 md:order-1">
               <img 
-                src="https://d2xsxph8kpxj0f.cloudfront.net/310519663308301979/erxFEdwsr7TB4KaQapbYzU/bero_warm_nobg_9a0a8ab2.png"
+                src="https://d2xsxph8kpxj0f.cloudfront.net/310519663308301979/erxFEdwsr7TB4KaQapbYzU/bero_warm_ai_removed_60e1f83e.png"
                 alt="Bero - Warm Expression"
                 className="w-full max-w-sm h-auto"
               />
             </div>
 
-            {/* Story Text */}
+            {/* Story Text - Pure Narrative Flow */}
             <div className="space-y-4 md:space-y-6 order-1 md:order-2">
-              <div className="bg-card border border-accent/30 border-l-4 border-l-accent p-4 md:p-6 rounded">
-                <p className="text-base md:text-xl text-foreground leading-relaxed">
-                  On October 10, Bero got liquidated.
-                </p>
-              </div>
+              <p className="text-base md:text-lg text-foreground leading-relaxed">
+                On October 10, Bero got liquidated.
+              </p>
 
-              <p className="text-sm md:text-lg text-muted-foreground leading-relaxed">
+              <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
                 Not a small loss. Everything was gone.
               </p>
 
-              <p className="text-sm md:text-lg text-muted-foreground leading-relaxed">
+              <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
                 It slammed its head on the desk—hard enough to lose a tooth.
               </p>
 
-              <p className="text-sm md:text-lg text-muted-foreground leading-relaxed">
+              <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
                 It stayed quiet for a while.
               </p>
 
-              <div className="bg-card border border-accent/30 border-l-4 border-l-accent p-4 md:p-6 rounded">
-                <p className="text-base md:text-xl text-foreground leading-relaxed font-semibold">
-                  Then, it picked up what was left…the money. And smiled again.
-                </p>
-              </div>
+              <p className="text-base md:text-lg text-foreground leading-relaxed font-semibold">
+                Then, it picked up what was left…the money. And smiled again.
+              </p>
 
-              <p className="text-sm md:text-lg text-muted-foreground leading-relaxed">
+              <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
                 Since then, it holds tighter than ever.
               </p>
 
-              <div className="bg-card border border-accent/30 border-l-4 border-l-accent p-4 md:p-6 rounded">
-                <p className="text-lg md:text-2xl text-foreground leading-relaxed font-bold">
-                  Just…one tooth less. 🐻
-                </p>
-              </div>
+              <p className="text-lg md:text-2xl text-foreground leading-relaxed font-bold">
+                Just…one tooth less. 🐻
+              </p>
             </div>
           </div>
 
