@@ -4,108 +4,222 @@ import { Link } from 'wouter';
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950">
+    <div className="min-h-screen bg-background text-foreground">
       {/* Navigation */}
-      <nav className="sticky top-0 z-50 bg-slate-950/80 backdrop-blur border-b border-slate-800">
+      <nav className="sticky top-0 z-50 bg-background/80 backdrop-blur border-b border-border">
         <div className="container mx-auto px-4 py-4 flex justify-between items-center">
-          <div className="text-2xl font-bold text-white">XCC - Bear Market Survivor Club</div>
-          <div className="flex gap-4">
-            <Link href="/" className="text-slate-300 hover:text-white transition">Home</Link>
-            <Link href="/about-bero" className="text-slate-300 hover:text-white transition">About Bero</Link>
-            <a href="#whitepaper" className="text-slate-300 hover:text-white transition">Whitepaper</a>
+          <div className="text-lg md:text-xl font-bold text-foreground">XCC</div>
+          <div className="flex gap-2 md:gap-6 text-sm md:text-base">
+            <Link href="/" className="text-muted-foreground hover:text-foreground transition">Home</Link>
+            <Link href="/about-bero" className="text-muted-foreground hover:text-foreground transition">About Bero</Link>
+            <a href="#whitepaper" className="text-muted-foreground hover:text-foreground transition">Whitepaper</a>
           </div>
         </div>
       </nav>
 
       {/* Hero Section */}
-      <section className="container mx-auto px-4 py-20 text-center">
-        <div className="mb-12">
-          <h1 className="text-6xl md:text-7xl font-black text-white mb-4 leading-tight">
-            <span className="text-white">Bear market.</span>
+      <section className="container mx-auto px-4 py-12 md:py-20 text-center">
+        {/* Top Tag */}
+        <div className="mb-8 md:mb-12">
+          <div className="inline-block border border-accent/50 rounded-full px-3 md:px-4 py-2 text-xs md:text-sm text-accent">
+            XCC - Bear Market Survivor Club
+          </div>
+        </div>
+
+        {/* Main Headline */}
+        <div className="mb-12 md:mb-16">
+          <h1 className="text-4xl md:text-6xl font-bold leading-tight">
+            <span className="text-3xl md:text-4xl">🐻</span>
             <br />
-            <span className="text-orange-500">Get a bear.</span>
+            Bear market.
+            <br />
+            <span className="text-accent">Get a bear.</span>
           </h1>
-          <p className="text-xl text-slate-400 mt-6">
-            When the market crashes, when you're down, when you need to hold tight—
+        </div>
+
+        {/* Bero Introduction Section */}
+        <div className="bg-card border border-border rounded-lg p-6 md:p-8 space-y-6 mb-12 md:mb-16">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 items-center">
+            {/* Bero Image */}
+            <div className="flex justify-center order-2 md:order-1">
+              <img 
+                src="https://d2xsxph8kpxj0f.cloudfront.net/310519663308301979/erxFEdwsr7TB4KaQapbYzU/bero_happy_nobg_1db99c04.png"
+                alt="Bero - The Bear"
+                className="w-full max-w-xs h-auto"
+              />
+            </div>
+            
+            {/* Bero Story */}
+            <div className="text-left space-y-4 order-1 md:order-2">
+              <h2 className="text-2xl md:text-3xl font-bold text-foreground">Meet Bero</h2>
+              <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
+                Bero is not just a bear. Bero is a <span className="text-accent font-semibold">survivor</span>.
+              </p>
+              <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
+                On October 10, Bero got liquidated. Everything was gone. But instead of giving up, Bero smiled again—one tooth less, but never giving up.
+              </p>
+              <p className="text-sm md:text-base text-muted-foreground leading-relaxed italic">
+                "Just vibes. Just hold. Just survive."
+              </p>
+              <div className="pt-2">
+                <Link href="/about-bero">
+                  <a className="text-accent hover:text-accent/80 font-semibold underline text-sm md:text-base">
+                    Read Bero's Full Story →
+                  </a>
+                </Link>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* Description */}
+        <div className="space-y-3 md:space-y-4 text-muted-foreground mb-8 md:mb-12">
+          <p className="text-sm md:text-base">A meme project built for this cycle.</p>
+          <p className="text-sm md:text-base leading-relaxed">
+            No fake roadmap. No forced narrative.
             <br />
-            <span className="text-orange-400 font-semibold">Meet Bero. Your bear market companion.</span>
+            Just a simple meme, a clear identity, and a
+            <br />
+            community built for the bear market.
           </p>
         </div>
 
-        {/* Bero Introduction */}
-        <div className="grid md:grid-cols-2 gap-12 items-center my-20">
-          <div className="flex justify-center">
-            <img 
-              src="https://d2xsxph8kpxj0f.cloudfront.net/310519663308301979/erxFEdwsr7TB4KaQapbYzU/6060D503-898E-4CC7-AA56-DF1C46F596BF_acc0cbd0.png"
-              alt="Bero - The Bear"
-              className="w-full max-w-sm drop-shadow-2xl"
-            />
-          </div>
-          <div className="text-left">
-            <h2 className="text-4xl font-bold text-white mb-6">Meet Bero</h2>
-            <p className="text-lg text-slate-300 mb-4">
-              Bero is more than just a bear. Bero is a symbol of resilience, of getting back up when you fall, of holding tight when everything feels lost.
-            </p>
-            <p className="text-lg text-slate-300 mb-6">
-              Notice the missing tooth? That's Bero's story. A story of loss, pain, and the choice to smile anyway.
-            </p>
-            <Link href="/about-bero">
-              <Button className="bg-orange-500 hover:bg-orange-600 text-white px-8 py-6 text-lg">
-                Read Bero's Story
-              </Button>
-            </Link>
-          </div>
-        </div>
-
-        {/* Community Section */}
-        <div className="my-20 py-12 border-t border-b border-slate-800">
-          <h3 className="text-3xl font-bold text-white mb-8">Join the Community</h3>
-          <div className="grid md:grid-cols-2 gap-6 max-w-2xl mx-auto">
-            <a 
-              href="https://t.me/XCCcommunity"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <Button className="w-full bg-blue-600 hover:bg-blue-700 text-white py-6 text-lg">
-                💬 Telegram Community
-              </Button>
-            </a>
-            <a 
-              href="https://x.com/getabearxcc"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <Button className="w-full bg-slate-700 hover:bg-slate-600 text-white py-6 text-lg">
-                🐦 Follow on X
-              </Button>
-            </a>
-          </div>
-        </div>
-
-        {/* Whitepaper Section */}
-        <div id="whitepaper" className="my-20">
-          <h3 className="text-3xl font-bold text-white mb-8">The Whitepaper</h3>
-          <Card className="bg-slate-900 border-slate-800 p-8 max-w-3xl mx-auto">
-            <p className="text-slate-300 mb-6">
-              Dive deep into the XCC philosophy. Understand the bear market, the community, and why Bero matters.
-            </p>
-            <Button className="bg-orange-500 hover:bg-orange-600 text-white px-8 py-6 text-lg">
-              📖 Read Full Whitepaper
+        {/* Action Buttons - Optimized for Mobile */}
+        <div className="flex flex-col gap-3 mb-8 md:mb-12">
+          <a 
+            href="https://t.me/XCCcommunity"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="w-full"
+          >
+            <Button className="w-full bg-accent hover:bg-accent/90 text-background font-semibold py-3 md:py-6 text-base md:text-lg">
+              💬 Join Telegram
             </Button>
-          </Card>
+          </a>
+          <a 
+            href="https://x.com/getabearxcc"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="w-full"
+          >
+            <Button className="w-full bg-secondary hover:bg-secondary/90 text-foreground font-semibold py-3 md:py-6 text-base md:text-lg">
+              𝕏 Follow on X
+            </Button>
+          </a>
+          <button
+            onClick={() => document.getElementById("whitepaper")?.scrollIntoView({ behavior: "smooth" })}
+            className="w-full"
+          >
+            <Button variant="outline" className="w-full py-3 md:py-6 text-base md:text-lg font-semibold">
+              📖 Read Whitepaper
+            </Button>
+          </button>
         </div>
 
         {/* Footer CTA */}
-        <div className="my-20 text-center">
-          <p className="text-2xl text-slate-300 mb-8">
-            <span className="text-orange-400 font-bold">Stay chill.</span>
+        <div className="text-center text-xs md:text-sm text-muted-foreground">
+          <p className="leading-relaxed">
+            Join the community. Read the whitepaper.
             <br />
-            <span className="text-orange-400 font-bold">Stay early.</span>
-            <br />
-            <span className="text-slate-400">Just vibes.</span>
+            <span className="font-bold text-foreground">Follow the story.</span>
           </p>
         </div>
       </section>
+
+      {/* Whitepaper Section */}
+      <section id="whitepaper" className="min-h-screen bg-background py-12 md:py-20 px-4 border-t border-border">
+        <div className="container mx-auto max-w-2xl space-y-8 md:space-y-12">
+          <h2 className="text-3xl md:text-4xl font-bold text-center text-accent mb-8 md:mb-12">Whitepaper</h2>
+          
+          <div className="space-y-8 md:space-y-12 text-muted-foreground text-sm md:text-base">
+            {/* Section 1: What is XCC */}
+            <div className="space-y-3 md:space-y-4">
+              <h3 className="text-xl md:text-2xl font-bold text-foreground">1. What is XCC?</h3>
+              <p className="leading-relaxed">XCC is a meme.</p>
+              <p className="leading-relaxed">Not a solution. Not a protocol. Not a revolution. Just a bear.</p>
+              <p className="leading-relaxed">XCC comes from a Chinese phrase: "熊炒炒" (Xiong Chao Chao)</p>
+              <p className="leading-relaxed">A bear market expression for those who still trade, still hope, and still try when everything is red.</p>
+              <p className="leading-relaxed font-semibold text-foreground">That spirit became XCC.</p>
+              <p className="leading-relaxed">👉 <span className="text-accent">Bear market? Get a bear.</span></p>
+            </div>
+
+            {/* Section 2: Why XCC exists */}
+            <div className="space-y-3 md:space-y-4">
+              <h3 className="text-xl md:text-2xl font-bold text-foreground">2. Why XCC exists</h3>
+              <p className="leading-relaxed">Every cycle has a narrative.</p>
+              <p className="leading-relaxed">Bull markets create heroes. Bear markets create confusion.</p>
+              <p className="leading-relaxed">People ask: "What should I buy?"</p>
+              <p className="leading-relaxed">We answer: Get a bear.</p>
+            </div>
+
+            {/* Section 3: Philosophy */}
+            <div className="space-y-3 md:space-y-4">
+              <h3 className="text-xl md:text-2xl font-bold text-foreground">3. Philosophy</h3>
+              <p className="leading-relaxed">No roadmap. No promises. No expectations.</p>
+              <p className="leading-relaxed">We don't predict the market. We react to it.</p>
+              <p className="leading-relaxed">When everything goes down, we hold something that doesn't care.</p>
+              <p className="leading-relaxed">A bear doesn't fight the bear market. It lives in it.</p>
+            </div>
+
+            {/* Section 4: Culture */}
+            <div className="space-y-3 md:space-y-4">
+              <h3 className="text-xl md:text-2xl font-bold text-foreground">4. Culture</h3>
+              <p className="leading-relaxed">XCC is not about utility. It's about:</p>
+              <ul className="list-disc list-inside space-y-2 ml-2">
+                <li>vibes</li>
+                <li>timing</li>
+                <li>shared emotion</li>
+              </ul>
+              <p className="leading-relaxed">If you get it, you get it. If you don't, that's fine.</p>
+              <p className="leading-relaxed">This is not for everyone.</p>
+              <p className="leading-relaxed font-semibold text-foreground">XCC is not for winners. It's for survivors.</p>
+            </div>
+
+            {/* Section 5: Token */}
+            <div className="space-y-3 md:space-y-4">
+              <h3 className="text-xl md:text-2xl font-bold text-foreground">5. Token</h3>
+              <p className="leading-relaxed">Ticker: XCC</p>
+              <p className="leading-relaxed">No complicated tokenomics. No hidden mechanics.</p>
+              <p className="leading-relaxed">Just a meme that moves when people believe in it.</p>
+              <p className="leading-relaxed">Not because it should. But because it exists.</p>
+            </div>
+
+            {/* Section 6: Community */}
+            <div className="space-y-3 md:space-y-4">
+              <h3 className="text-xl md:text-2xl font-bold text-foreground">6. Community</h3>
+              <p className="leading-relaxed">There is no "team". Only those who are early.</p>
+              <p className="leading-relaxed">Only those who stay. Only those who understand:</p>
+              <p className="leading-relaxed italic">In a bear market, you don't chase. You embrace.</p>
+            </div>
+
+            {/* Section 7: Memory */}
+            <div className="space-y-3 md:space-y-4">
+              <h3 className="text-xl md:text-2xl font-bold text-foreground">7. Memory</h3>
+              <p className="leading-relaxed">XCC is not here to be useful. It's here to be remembered.</p>
+              <p className="leading-relaxed">Every loss. Every mistake. Every "why did I buy that?"</p>
+              <p className="leading-relaxed">👉 <span className="text-accent">You will think of the bear.</span></p>
+            </div>
+
+            {/* Section 8: Final words */}
+            <div className="space-y-3 md:space-y-4">
+              <h3 className="text-xl md:text-2xl font-bold text-foreground">8. Final words</h3>
+              <p className="leading-relaxed">This is not financial advice.</p>
+              <p className="leading-relaxed">This is not a guarantee.</p>
+              <p className="leading-relaxed">This is not a safe place.</p>
+              <p className="leading-relaxed font-semibold text-foreground">This is a bear. 🐻</p>
+            </div>
+          </div>
+
+          <div className="border-t border-border pt-6 md:pt-8 mt-8 md:mt-12 text-center text-xs md:text-sm text-muted-foreground">
+            <p>Built for the bear market. By the survivors.</p>
+          </div>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="border-t border-border py-4 md:py-6 text-center text-xs md:text-sm text-muted-foreground">
+        <p>© XCC • Built for the bear market</p>
+      </footer>
     </div>
   );
 }
