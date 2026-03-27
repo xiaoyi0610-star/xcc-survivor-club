@@ -30,7 +30,7 @@ export default function AboutBero() {
             {/* Image */}
             <div className="flex justify-center order-2 md:order-1">
               <img 
-                src="https://d2xsxph8kpxj0f.cloudfront.net/310519663308301979/erxFEdwsr7TB4KaQapbYzU/bero_warm_final_470eb59a.png"
+                src="https://d2xsxph8kpxj0f.cloudfront.net/310519663308301979/erxFEdwsr7TB4KaQapbYzU/bero_warm_v2_12cd7625.png"
                 alt="Bero - Warm Expression"
                 className="w-full max-w-sm h-auto"
               />
