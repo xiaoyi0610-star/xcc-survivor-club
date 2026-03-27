@@ -54,19 +54,22 @@ export default function Home() {
             
             {/* Bero Story */}
             <div className="text-left space-y-4 order-1 md:order-2">
-              <h2 className="text-2xl md:text-3xl font-bold text-foreground">Meet Bero</h2>
+              <h2 className="text-2xl md:text-3xl font-bold text-foreground">The Missing Tooth</h2>
               <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
-                Bero is not just a bear. Bero is a <span className="text-accent font-semibold">survivor</span>.
+                October 10.
               </p>
               <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
-                On October 10, Bero got liquidated. Everything was gone. But instead of giving up, Bero smiled again—one tooth less, but never giving up.
+                Liquidated.
               </p>
-              <p className="text-sm md:text-base text-muted-foreground leading-relaxed italic">
-                "Just vibes. Just hold. Just survive."
+              <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
+                One tooth gone.
+              </p>
+              <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
+                Still smiling.
               </p>
               <div className="pt-2">
                 <Link href="/about-bero" className="text-accent hover:text-accent/80 font-semibold underline text-sm md:text-base inline-block">
-                  Read Bero's Full Story →
+                  Read the story →
                 </Link>
               </div>
             </div>
