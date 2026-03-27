@@ -10,7 +10,7 @@ export default function AboutBero() {
           <div className="text-lg md:text-xl font-bold text-foreground">XCC</div>
           <div className="flex gap-2 md:gap-6 text-sm md:text-base">
             <Link href="/" className="text-muted-foreground hover:text-foreground transition">Home</Link>
-            <Link href="/about-bero" className="text-muted-foreground hover:text-foreground transition">About Bero</Link>
+            <Link href="/about-bero" className="text-muted-foreground hover:text-foreground transition">Story</Link>
             <a href="/#whitepaper" className="text-muted-foreground hover:text-foreground transition">Whitepaper</a>
           </div>
         </div>
@@ -112,9 +112,10 @@ export default function AboutBero() {
           {/* Call to Action */}
           <div className="text-center space-y-6 md:space-y-8">
             <div>
-              <h3 className="text-xl md:text-2xl font-bold text-foreground mb-3 md:mb-4">Are You a Survivor?</h3>
+              <h3 className="text-xl md:text-2xl font-bold text-foreground mb-3 md:mb-4">Are you a survivor?</h3>
               <p className="text-sm md:text-base text-muted-foreground mb-6 md:mb-8 leading-relaxed">
-                If you've been through the bear market, if you've felt the pain, if you're still here—you're one of us.
+                If you're still here—<br />
+                <span className="text-foreground font-semibold">you're one of us.</span>
               </p>
             </div>
 
