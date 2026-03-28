@@ -124,19 +124,24 @@ export default function Home() {
       </section>
 
       {/* Tell Bero Section */}
-      <section className="container mx-auto px-4 py-8 md:py-12 text-center">
+      <section className="container mx-auto px-4 py-4 md:py-6 text-center">
         <div className="max-w-2xl mx-auto">
           <p className="text-xs md:text-sm text-muted-foreground leading-relaxed">
             if you have something to say,
             <br />
             <a
               href="mailto:getabearxcc@gmail.com"
-              className="text-foreground hover:text-accent transition underline decoration-accent underline-offset-2 hover:decoration-2"
+              className="text-foreground hover:text-accent transition"
             >
               tell bero.
             </a>
             <br />
-            getabearxcc@gmail.com
+            <a
+              href="mailto:getabearxcc@gmail.com"
+              className="text-foreground hover:text-accent transition underline decoration-accent underline-offset-2 hover:decoration-2"
+            >
+              getabearxcc@gmail.com
+            </a>
           </p>
         </div>
       </section>
