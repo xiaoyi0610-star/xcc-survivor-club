@@ -11,7 +11,7 @@ export default function AboutBero() {
           <div className="flex gap-2 md:gap-6 text-sm md:text-base">
             <Link href="/" className="text-muted-foreground hover:text-foreground transition">Home</Link>
             <Link href="/about-bero" className="text-muted-foreground hover:text-foreground transition">Story</Link>
-            <a href="/#whitepaper" className="text-muted-foreground hover:text-foreground transition">Whitepaper</a>
+            <Link href="/whitepaper" className="text-muted-foreground hover:text-foreground transition">Whitepaper</Link>
           </div>
         </div>
       </nav>
