@@ -179,9 +179,27 @@ export default function Home() {
             <div className="space-y-3 md:space-y-4">
               <h3 className="text-xl md:text-2xl font-bold text-foreground">5. Token</h3>
               <p className="leading-relaxed">Ticker: XCC</p>
-              <p className="leading-relaxed">No complicated tokenomics. No hidden mechanics.</p>
-              <p className="leading-relaxed">Just a meme that moves when people believe in it.</p>
-              <p className="leading-relaxed">Not because it should. But because it exists.</p>
+              <p className="leading-relaxed">XCC is a meme.</p>
+              <p className="leading-relaxed">No complicated mechanics.</p>
+              <p className="leading-relaxed">No hidden rules.</p>
+              
+              <p className="leading-relaxed mt-4 font-semibold text-foreground">Total Supply: 10,000,000,000</p>
+              <p className="leading-relaxed">A big number.</p>
+              <p className="leading-relaxed">Because in a bear market,</p>
+              <p className="leading-relaxed">people don't count value.</p>
+              <p className="leading-relaxed">They count what's left.</p>
+              
+              <p className="leading-relaxed mt-4 font-semibold text-foreground">Distribution:</p>
+              <p className="leading-relaxed">— 80% — Liquidity</p>
+              <p className="leading-relaxed">— 10% — Community</p>
+              <p className="leading-relaxed">— 5% — Team</p>
+              <p className="leading-relaxed">— 5% — Reserve</p>
+              
+              <p className="leading-relaxed mt-4">❗️Liquidity will be locked.</p>
+              <p className="leading-relaxed">❗️No taxes.</p>
+              <p className="leading-relaxed font-semibold text-foreground">Built simple.</p>
+              <p className="leading-relaxed font-semibold text-foreground">Built transparent.</p>
+              <p className="leading-relaxed font-semibold text-foreground">Built to stay.</p>
             </div>
 
             {/* Section 6: Community */}
