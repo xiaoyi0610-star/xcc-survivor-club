@@ -145,10 +145,10 @@ export default function Whitepaper() {
                 <div className="space-y-3">
                   <p className="font-bold text-foreground">Distribution:</p>
                   <div className="space-y-2 ml-4 text-sm md:text-base">
-                    <p>— 80% — Liquidity</p>
-                    <p>— 10% — Community</p>
+                    <p>— 70% — Liquidity</p>
+                    <p>— 15% — Community</p>
                     <p>— 5% — Team</p>
-                    <p>— 5% — Reserve</p>
+                    <p>— 10% — Reserve</p>
                   </div>
                 </div>
 
