@@ -154,8 +154,14 @@ export default function Whitepaper() {
 
                 {/* Commitments */}
                 <div className="bg-accent/10 border border-accent/20 rounded p-4 md:p-5 space-y-3">
-                  <p>❗️ <span className="font-semibold text-foreground">Liquidity will be locked.</span></p>
+                  <p>❗️ <span className="font-semibold text-foreground">Liquidity locked for 1 year.</span></p>
                   <p>❗️ <span className="font-semibold text-foreground">No taxes.</span></p>
+                </div>
+
+                {/* Contract Address */}
+                <div className="space-y-2">
+                  <p className="font-bold text-foreground">Contract Address</p>
+                  <p className="font-mono text-sm md:text-base break-all">D3sHo2x96Rm8mTXE7FyWWhTJABcjQe2Ad5A5voKv248Q</p>
                 </div>
 
                 {/* Final Statement */}

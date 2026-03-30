@@ -144,6 +144,15 @@ export default function Home() {
             </a>
           </p>
         </div>
+
+        {/* Contract Address Section */}
+        <div className="py-4 md:py-6 px-4 space-y-2 text-sm md:text-base">
+          <p className="text-muted-foreground">
+            If you were looking for it—
+            <br />
+            <span className="text-foreground font-mono">CA: D3sHo2x96Rm8mTXE7FyWWhTJABcjQe2Ad5A5voKv248Q</span>
+          </p>
+        </div>
       </section>
 
       {/* Footer */}
